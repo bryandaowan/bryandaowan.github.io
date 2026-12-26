@@ -1,0 +1,5 @@
+---
+title: "Methods Lab"
+subtitle: "Simulated data only. No participant contributed to these demonstrations."
+listing: { contents: "*.qmd", type: table, sort: "date desc", fields: [date, title, categories, difficulty], field-display-names: { difficulty: Level } }
+---

@@ -1,0 +1,28 @@
+---
+title: "Publications"
+---
+
+## Peer-reviewed article
+
+::: {.entry}
+Pili, V. A. M., Reveldez, M. A. L., Madrid, D. R. C., **Daowan, B. D.**, & Aruta, J. J. B. R. (2025). Exploring the demographic and psychological predictors of willingness to pay taxes for the environment among Filipino taxpayers in 2010 and 2020. *Asia-Pacific Social Science Review, 25*(1), Article 4. <https://doi.org/10.59588/2350-8329.1557>
+
+[My contribution: literature review, especially the policy literature, and manuscript revision.]{.status}
+:::
+
+## Working paper
+
+[Not peer reviewed.]{.status}
+
+::: {.entry}
+Dela Peña, M., Prieto, M. L., Hartigan-Go, K., Aristorenas, L., & **Daowan, B.** (2024). *Mental health in the Philippines: A policy challenge*. Ateneo School of Government Working Paper Series. <https://doi.org/10.2139/ssrn.4882382>
+
+[My contribution: study design, field interviews and focus groups, and the account of local implementation.]{.status}
+:::
+
+<!-- Add these headings only when something belongs under them:
+## Preprints
+## Conference presentations
+## Open research reports   (a DOI from Zenodo is not peer review)
+## Research software
+-->

@@ -1,0 +1,43 @@
+project:
+  type: website
+  output-dir: docs        # GitHub Pages publishes this folder
+  # Only pages listed here are published. When you have a first project page,
+  # note or methods demo, add it here and turn on its menu line below.
+  render:
+    - index.qmd
+    - research.qmd
+    - publications.qmd
+    - cv.qmd
+    - about.qmd
+    # - research/*.qmd
+    # - methods-lab/*.qmd
+    # - notes/*.qmd
+  resources: ["fonts/*", ".nojekyll"]
+
+website:
+  title: "Bryan D. Daowan"
+  site-url: https://bryandaowan.github.io
+  description: "Behavioral researcher studying wellbeing at work, emotion between people, and how both are measured."
+  search: false
+  navbar:
+    collapse-below: md
+    right:
+      - { text: Research, href: research.qmd }
+      - { text: Publications, href: publications.qmd }
+      - { text: CV, href: cv.qmd }
+      - { text: About, href: about.qmd }
+      # - { text: Methods Lab, href: methods-lab/index.qmd }
+      # - { text: Notes, href: notes/index.qmd }
+  page-footer:
+    left: "Text CC BY 4.0. Built with [Quarto](https://quarto.org)."
+    right: "[Email](mailto:daowanbryan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/daowanbryan)"
+    # When they exist, add: · [ORCID](https://orcid.org/...) · [GitHub](https://github.com/...) · [OSF](https://osf.io/...)
+
+format:
+  html:
+    theme: [default, theme.scss]
+    css: fonts/fonts.css
+    toc: false
+    link-external-newwindow: false
+    anchor-sections: false
+    lang: en

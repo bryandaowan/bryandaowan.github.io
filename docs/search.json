@@ -1,0 +1,142 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I came to psychology through economics. As an economic research specialist at a Philippine bank I wrote industry outlooks and modelled how the wider economy touched the business. The models described constraints well. They said little about how people live inside them.\nThat question led me to graduate study in clinical psychology and to fieldwork on the Philippine Mental Health Act, where I interviewed the local officers expected to turn a national law into services. Since then I have worked on program evaluation, digital mental health and, most recently, workforce research and the measurement of wellbeing at work.\nOne question runs through this work: how do institutions shape what people experience, what they are willing to report, and whether support reaches them?"
+  },
+  {
+    "objectID": "about.html#how-i-work",
+    "href": "about.html#how-i-work",
+    "title": "About",
+    "section": "How I work",
+    "text": "How I work\nMatch the claim to the design. Most of my applied work is observational, so I spend as much effort on what it cannot show as on what it can.\nAsk what a scale means to the person answering it. A score is only as good as the shared understanding behind the item.\nShow the working. Independent projects come with a plan, code, a decision log and a statement of how AI tools were used."
+  },
+  {
+    "objectID": "about.html#what-i-am-still-learning",
+    "href": "about.html#what-i-am-still-learning",
+    "title": "About",
+    "section": "What I am still learning",
+    "text": "What I am still learning\nConfirmatory factor analysis, structural equation modeling and randomized experimental design. The projects on this site are partly how I am learning them, and each one says what was done with help."
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About",
+    "section": "Contact",
+    "text": "Contact\ndaowanbryan@gmail.com or LinkedIn. I am glad to hear from researchers working on emotion regulation, occupational wellbeing or measurement in Filipino and Southeast Asian settings."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Pili, V. A. M., Reveldez, M. A. L., Madrid, D. R. C., Daowan, B. D., & Aruta, J. J. B. R. (2025). Exploring the demographic and psychological predictors of willingness to pay taxes for the environment among Filipino taxpayers in 2010 and 2020. Asia-Pacific Social Science Review, 25(1), Article 4. https://doi.org/10.59588/2350-8329.1557\nMy contribution: literature review, especially the policy literature, and manuscript revision."
+  },
+  {
+    "objectID": "publications.html#peer-reviewed-article",
+    "href": "publications.html#peer-reviewed-article",
+    "title": "Publications",
+    "section": "",
+    "text": "Pili, V. A. M., Reveldez, M. A. L., Madrid, D. R. C., Daowan, B. D., & Aruta, J. J. B. R. (2025). Exploring the demographic and psychological predictors of willingness to pay taxes for the environment among Filipino taxpayers in 2010 and 2020. Asia-Pacific Social Science Review, 25(1), Article 4. https://doi.org/10.59588/2350-8329.1557\nMy contribution: literature review, especially the policy literature, and manuscript revision."
+  },
+  {
+    "objectID": "publications.html#working-paper",
+    "href": "publications.html#working-paper",
+    "title": "Publications",
+    "section": "Working paper",
+    "text": "Working paper\nNot peer reviewed.\n\nDela Peña, M., Prieto, M. L., Hartigan-Go, K., Aristorenas, L., & Daowan, B. (2024). Mental health in the Philippines: A policy challenge. Ateneo School of Government Working Paper Series. https://doi.org/10.2139/ssrn.4882382\nMy contribution: study design, field interviews and focus groups, and the account of local implementation."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Bryan D. Daowan",
+    "section": "",
+    "text": "Bryan D. Daowan\nI trained in economics at the University of the Philippines Los Baños and am completing an MS in Psychology (Clinical) at De La Salle University, Manila. My research has moved from industry analysis in banking, to how local governments put mental health law into practice, to wellbeing in the workplace.\nRead the CV or see current research."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Bryan D. Daowan",
+    "section": "Research interests",
+    "text": "Research interests\n\nWellbeing at work and how it is measured\nWhat working conditions make work sustainable, and whether the scales used to find out mean the same thing to Filipino workers as to the people they were written for.\n\n\nEmotion between people\nHow people try to change what others feel, helpfully and harmfully, and what happens when an AI writing assistant sits in the middle of a conflict.\n\n\nMental health policy in practice\nWhy a national law becomes different services in different towns."
+  },
+  {
+    "objectID": "index.html#selected-publications",
+    "href": "index.html#selected-publications",
+    "title": "Bryan D. Daowan",
+    "section": "Selected publications",
+    "text": "Selected publications\n\nExploring the demographic and psychological predictors of willingness to pay taxes for the environment among Filipino taxpayers in 2010 and 2020. Pili, Reveldez, Madrid, Daowan, and Aruta (2025). Asia-Pacific Social Science Review, 25(1), Article 4. doi.org/10.59588/2350-8329.1557\n\n\nMental health in the Philippines: A policy challenge. Dela Peña, Prieto, Hartigan-Go, Aristorenas, and Daowan (2024). Working paper, Ateneo School of Government. doi.org/10.2139/ssrn.4882382"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Each project says where it stands. Nothing is described as a finding until the report has been reviewed."
+  },
+  {
+    "objectID": "research.html#emotion-between-people",
+    "href": "research.html#emotion-between-people",
+    "title": "Research",
+    "section": "Emotion between people",
+    "text": "Emotion between people\n\nInterpersonal emotion regulation in AI-assisted conflict writing\nMaster’s thesis. Proposal stage: no data collected.\nDoes having an AI writing assistant change how a tendency to make others feel worse shows up in a conflict message? A randomized experiment is planned at De La Salle University.\n\n\nReceiving emotional support: does the measure hold up?\nIndependent secondary analysis. Feasibility stage: dataset not yet audited.\nA planned reanalysis of openly shared data on how people experience others’ attempts to help with their emotions. It asks whether four kinds of response, including hostility, can be measured as separate things."
+  },
+  {
+    "objectID": "research.html#wellbeing-at-work",
+    "href": "research.html#wellbeing-at-work",
+    "title": "Research",
+    "section": "Wellbeing at work",
+    "text": "Wellbeing at work\n\nApplied workforce research\nInternal studies for employers, 2026.\nMy applied work includes a mixed-methods study of sustainable working hours, a person-centered analysis of employee experience and an observational evaluation of leadership training. The data and findings belong to the organizations and are not shared here."
+  },
+  {
+    "objectID": "research.html#mental-health-policy-in-practice",
+    "href": "research.html#mental-health-policy-in-practice",
+    "title": "Research",
+    "section": "Mental health policy in practice",
+    "text": "Mental health policy in practice\n\nLocal implementation of the Philippine Mental Health Act\nCompleted 2022. Informed a 2024 working paper.\nFocus groups and interviews with health and social welfare officers in one province and two cities. See the working paper."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum vitae",
+    "section": "",
+    "text": "daowanbryan@gmail.com · linkedin.com/in/daowanbryan\nLast revised 26 December 2026. Download as PDF"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum vitae",
+    "section": "Education",
+    "text": "Education\n\n2020 to present\nMS Psychology, major in Clinical Psychology, De La Salle University, Manila. Coursework completed and comprehensive examinations passed. Thesis at proposal stage; adviser Dr. Shayne G. Polias.\n\n\n2013 to 2017\nBS Economics, cum laude, University of the Philippines Los Baños. Sole-authored thesis on rules of origin and Singapore’s foreign direct investment, using a panel model of 12 manufacturing industries."
+  },
+  {
+    "objectID": "cv.html#publications",
+    "href": "cv.html#publications",
+    "title": "Curriculum vitae",
+    "section": "Publications",
+    "text": "Publications\nPili, V. A. M., Reveldez, M. A. L., Madrid, D. R. C., Daowan, B. D., & Aruta, J. J. B. R. (2025). Exploring the demographic and psychological predictors of willingness to pay taxes for the environment among Filipino taxpayers in 2010 and 2020. Asia-Pacific Social Science Review, 25(1), Article 4. https://doi.org/10.59588/2350-8329.1557\nWorking paper. Dela Peña, M., Prieto, M. L., Hartigan-Go, K., Aristorenas, L., & Daowan, B. (2024). Mental health in the Philippines: A policy challenge. Ateneo School of Government. https://doi.org/10.2139/ssrn.4882382"
+  },
+  {
+    "objectID": "cv.html#research-appointments",
+    "href": "cv.html#research-appointments",
+    "title": "Curriculum vitae",
+    "section": "Research appointments",
+    "text": "Research appointments\n\n2026 to present\nBusiness Analysis Analyst, Equinix, contracted through Avensys Consulting\n\n\n2026 to present\nResearch and Development Associate (part-time), Narra Health\n\n\n2026 to present\nSenior Research Assistant (contractor), AHA! Behavioral Design\n\n\n2025 to 2026\nResearch and Development Specialist, PowerVision EAP\n\n\n2025\nTechnical Assistant II, Department of Education, Philippines\n\n\n2024\nPlanning Officer II, Policy Unit, Council for the Welfare of Children\n\n\n2023 to 2024\nAcademic, Research, and Development Officer, Empath\n\n\n2022 to 2023\nResearch Assistant; Research and Policy Associate, Unilab Foundation\n\n\n2018 to 2021\nEconomic Research Specialist, Philippine National Bank"
+  },
+  {
+    "objectID": "cv.html#methods",
+    "href": "cv.html#methods",
+    "title": "Curriculum vitae",
+    "section": "Methods",
+    "text": "Methods\nUsed independently. Survey analysis, panel regression, exploratory factor analysis, latent profile analysis, semi-structured interviewing, codebook development, program evaluation.\nUsed with others. Focus groups, reflexive thematic analysis, item development.\nDeveloping. Confirmatory factor analysis, randomized experimental design, moderated mediation.\nSoftware. R (latent profile analysis), Stata, EViews, Excel. Basic SPSS, jamovi and NVivo."
+  },
+  {
+    "objectID": "cv.html#honors",
+    "href": "cv.html#honors",
+    "title": "Curriculum vitae",
+    "section": "Honors",
+    "text": "Honors\nUniversity Scholar and College Scholar, UP Los Baños (three semesters each, 2014 to 2017). Member, Honor Society of Phi Kappa Phi."
+  }
+]

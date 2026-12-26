@@ -1,0 +1,109 @@
+---
+title: "Curriculum vitae"
+subtitle: "Bryan D. Daowan"
+filters: [cv-layout.lua]
+format:
+  html:
+    format-links: false
+  typst:
+    papersize: a4
+    margin: { x: 2.2cm, y: 1.9cm }
+    fontsize: 10.5pt
+    title: "Bryan D. Daowan"
+    subtitle: "Curriculum vitae"
+---
+
+[daowanbryan@gmail.com](mailto:daowanbryan@gmail.com) · [linkedin.com/in/daowanbryan](https://www.linkedin.com/in/daowanbryan)
+
+[Last revised 26 December 2026.]{.status} [[Download as PDF](cv.pdf)]{.content-visible when-format="html"}
+
+
+## Education
+
+::: {.row-date}
+2020 to present
+
+**MS Psychology, major in Clinical Psychology**, De La Salle University, Manila. Coursework completed and comprehensive examinations passed. Thesis at proposal stage; adviser Dr. Shayne G. Polias.
+:::
+
+::: {.row-date}
+2013 to 2017
+
+**BS Economics, *cum laude***, University of the Philippines Los Baños. Sole-authored thesis on rules of origin and Singapore's foreign direct investment, using a panel model of 12 manufacturing industries.
+:::
+
+## Publications
+
+Pili, V. A. M., Reveldez, M. A. L., Madrid, D. R. C., **Daowan, B. D.**, & Aruta, J. J. B. R. (2025). Exploring the demographic and psychological predictors of willingness to pay taxes for the environment among Filipino taxpayers in 2010 and 2020. *Asia-Pacific Social Science Review, 25*(1), Article 4. <https://doi.org/10.59588/2350-8329.1557>
+
+**Working paper.** Dela Peña, M., Prieto, M. L., Hartigan-Go, K., Aristorenas, L., & **Daowan, B.** (2024). *Mental health in the Philippines: A policy challenge*. Ateneo School of Government. <https://doi.org/10.2139/ssrn.4882382>
+
+## Research appointments
+
+::: {.row-date}
+2026 to present
+
+**Business Analysis Analyst**, Equinix, contracted through Avensys Consulting
+:::
+
+::: {.row-date}
+2026 to present
+
+**Research and Development Associate** (part-time), Narra Health
+:::
+
+::: {.row-date}
+2026 to present
+
+**Senior Research Assistant** (contractor), AHA! Behavioral Design
+:::
+
+::: {.row-date}
+2025 to 2026
+
+**Research and Development Specialist**, PowerVision EAP
+:::
+
+::: {.row-date}
+2025
+
+**Technical Assistant II**, Department of Education, Philippines
+:::
+
+::: {.row-date}
+2024
+
+**Planning Officer II**, Policy Unit, Council for the Welfare of Children
+:::
+
+::: {.row-date}
+2023 to 2024
+
+**Academic, Research, and Development Officer**, Empath
+:::
+
+::: {.row-date}
+2022 to 2023
+
+**Research Assistant; Research and Policy Associate**, Unilab Foundation
+:::
+
+::: {.row-date}
+2018 to 2021
+
+**Economic Research Specialist**, Philippine National Bank
+:::
+
+## Methods
+
+**Used independently.** Survey analysis, panel regression, exploratory factor analysis, latent profile analysis, semi-structured interviewing, codebook development, program evaluation.
+
+**Used with others.** Focus groups, reflexive thematic analysis, item development.
+
+**Developing.** Confirmatory factor analysis, randomized experimental design, moderated mediation.
+
+**Software.** R (latent profile analysis), Stata, EViews, Excel. Basic SPSS, jamovi and NVivo.
+
+## Honors
+
+University Scholar and College Scholar, UP Los Baños (three semesters each, 2014 to 2017). Member, Honor Society of Phi Kappa Phi.

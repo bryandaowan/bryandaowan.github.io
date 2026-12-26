@@ -1,0 +1,25 @@
+---
+title: "About"
+---
+
+I came to psychology through economics. As an economic research specialist at a Philippine bank I wrote industry outlooks and modelled how the wider economy touched the business. The models described constraints well. They said little about how people live inside them.
+
+That question led me to graduate study in clinical psychology and to fieldwork on the Philippine Mental Health Act, where I interviewed the local officers expected to turn a national law into services. Since then I have worked on program evaluation, digital mental health and, most recently, workforce research and the measurement of wellbeing at work.
+
+One question runs through this work: how do institutions shape what people experience, what they are willing to report, and whether support reaches them?
+
+## How I work
+
+**Match the claim to the design.** Most of my applied work is observational, so I spend as much effort on what it cannot show as on what it can.
+
+**Ask what a scale means to the person answering it.** A score is only as good as the shared understanding behind the item.
+
+**Show the working.** Independent projects come with a plan, code, a decision log and a statement of how AI tools were used.
+
+## What I am still learning
+
+Confirmatory factor analysis, structural equation modeling and randomized experimental design. The projects on this site are partly how I am learning them, and each one says what was done with help.
+
+## Contact
+
+[daowanbryan@gmail.com](mailto:daowanbryan@gmail.com) or [LinkedIn](https://www.linkedin.com/in/daowanbryan). I am glad to hear from researchers working on emotion regulation, occupational wellbeing or measurement in Filipino and Southeast Asian settings.

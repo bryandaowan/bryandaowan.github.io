@@ -1,0 +1,5 @@
+---
+title: "Research notes"
+subtitle: "Informal and unreviewed"
+listing: { contents: "*.qmd", type: default, sort: "date desc", fields: [date, title, description] }
+---

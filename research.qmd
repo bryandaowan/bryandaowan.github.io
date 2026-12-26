@@ -1,0 +1,39 @@
+---
+title: "Research"
+---
+
+Each project says where it stands. Nothing is described as a finding until the report has been reviewed.
+
+## Emotion between people
+
+::: {.entry}
+### Interpersonal emotion regulation in AI-assisted conflict writing
+[Master's thesis. Proposal stage: no data collected.]{.status}
+
+Does having an AI writing assistant change how a tendency to make others feel worse shows up in a conflict message? A randomized experiment is planned at De La Salle University.
+:::
+
+::: {.entry}
+### Receiving emotional support: does the measure hold up?
+[Independent secondary analysis. Feasibility stage: dataset not yet audited.]{.status}
+
+A planned reanalysis of openly shared data on how people experience others' attempts to help with their emotions. It asks whether four kinds of response, including hostility, can be measured as separate things.
+:::
+
+## Wellbeing at work
+
+::: {.entry}
+### Applied workforce research
+[Internal studies for employers, 2026.]{.status}
+
+My applied work includes a mixed-methods study of sustainable working hours, a person-centered analysis of employee experience and an observational evaluation of leadership training. The data and findings belong to the organizations and are not shared here.
+:::
+
+## Mental health policy in practice
+
+::: {.entry}
+### Local implementation of the Philippine Mental Health Act
+[Completed 2022. Informed a 2024 working paper.]{.status}
+
+Focus groups and interviews with health and social welfare officers in one province and two cities. See [the working paper](https://doi.org/10.2139/ssrn.4882382).
+:::

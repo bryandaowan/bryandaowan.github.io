@@ -1,0 +1,42 @@
+---
+pagetitle: "Bryan D. Daowan"
+---
+
+```{=html}
+<h1 class="visually-hidden">Bryan D. Daowan</h1>
+```
+
+::: {.lead-statement}
+I study how people manage emotion, their own and one another's, at work and through technology, and how to measure wellbeing fairly across cultures.
+:::
+
+I trained in economics at the University of the Philippines Los Baños and am completing an MS in Psychology (Clinical) at De La Salle University, Manila. My research has moved from industry analysis in banking, to how local governments put mental health law into practice, to wellbeing in the workplace.
+
+[Read the CV](cv.qmd) or [see current research](research.qmd).
+
+## Research interests
+
+::: {.entry}
+### Wellbeing at work and how it is measured
+What working conditions make work sustainable, and whether the scales used to find out mean the same thing to Filipino workers as to the people they were written for.
+:::
+
+::: {.entry}
+### Emotion between people
+How people try to change what others feel, helpfully and harmfully, and what happens when an AI writing assistant sits in the middle of a conflict.
+:::
+
+::: {.entry}
+### Mental health policy in practice
+Why a national law becomes different services in different towns.
+:::
+
+## Selected publications
+
+::: {.entry}
+**Exploring the demographic and psychological predictors of willingness to pay taxes for the environment among Filipino taxpayers in 2010 and 2020.** Pili, Reveldez, Madrid, **Daowan**, and Aruta (2025). *Asia-Pacific Social Science Review, 25*(1), Article 4. [doi.org/10.59588/2350-8329.1557](https://doi.org/10.59588/2350-8329.1557)
+:::
+
+::: {.entry}
+**Mental health in the Philippines: A policy challenge.** Dela Peña, Prieto, Hartigan-Go, Aristorenas, and **Daowan** (2024). Working paper, Ateneo School of Government. [doi.org/10.2139/ssrn.4882382](https://doi.org/10.2139/ssrn.4882382)
+:::

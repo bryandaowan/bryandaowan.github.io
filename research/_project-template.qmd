@@ -1,0 +1,21 @@
+---
+title: "Plain-language title"
+subtitle: "Status: Protocol / In progress / Released on DATE"
+---
+<!-- Copy this file, drop the leading underscore, fill it in, and link it from research.qmd -->
+
+**In brief.** Three sentences for a reader who is not a psychologist.
+
+## Question
+
+## Why it matters
+
+## Data and method
+
+## What I found
+<!-- "Not yet established" until the report has been reviewed. -->
+
+## What this cannot show
+
+## Materials
+Report · Code · Data source · OSF registration · DOI

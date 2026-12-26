@@ -1,0 +1,6 @@
+---
+title: "Title"
+description: "One sentence."
+date: 2027-01-01
+categories: []
+---
