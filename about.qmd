@@ -1,5 +1,6 @@
 ---
 title: "About"
+description-meta: "About Bryan D. Daowan, a behavioral researcher trained in economics and clinical psychology in the Philippines."
 ---
 
 I came to psychology through economics. As an economic research specialist at a Philippine bank I wrote industry outlooks and modelled how the wider economy touched the business. The models described constraints well. They said little about how people live inside them.

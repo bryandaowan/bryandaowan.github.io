@@ -1,5 +1,6 @@
 ---
 title: "Publications"
+description-meta: "Publications by Bryan D. Daowan: a peer-reviewed article and a mental health policy working paper."
 ---
 
 ## Peer-reviewed article

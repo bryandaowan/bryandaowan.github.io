@@ -1,5 +1,9 @@
 ---
-pagetitle: "Bryan D. Daowan"
+pagetitle: "Behavioral Researcher"
+description-meta: "Bryan D. Daowan is a behavioral researcher in the Philippines studying wellbeing at work, emotion between people, and how both are measured."
+format:
+  html:
+    include-in-header: home-head.html
 ---
 
 ```{=html}

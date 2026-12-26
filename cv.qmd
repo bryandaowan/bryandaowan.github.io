@@ -1,5 +1,6 @@
 ---
 title: "Curriculum vitae"
+description-meta: "Curriculum vitae of Bryan D. Daowan, behavioral researcher and MS Psychology student at De La Salle University."
 subtitle: "Bryan D. Daowan"
 filters: [cv-layout.lua]
 format:

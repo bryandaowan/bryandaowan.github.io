@@ -1,5 +1,6 @@
 ---
 title: "Research"
+description-meta: "Current and past research by Bryan D. Daowan on emotion regulation, AI-assisted conflict writing, wellbeing at work and mental health policy."
 ---
 
 Each project says where it stands. Nothing is described as a finding until the report has been reviewed.
