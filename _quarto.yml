@@ -30,8 +30,8 @@ website:
       # - { text: Notes, href: notes/index.qmd }
   page-footer:
     left: "Text CC BY 4.0. Built with [Quarto](https://quarto.org)."
-    right: "[Email](mailto:daowanbryan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/daowanbryan)"
-    # When they exist, add: · [ORCID](https://orcid.org/...) · [GitHub](https://github.com/...) · [OSF](https://osf.io/...)
+    right: "[Email](mailto:daowanbryan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/daowanbryan) · [ORCID](https://orcid.org/0009-0005-2598-2172) · [GitHub](https://github.com/bryandaowan)"
+    # When it exists, add: · [OSF](https://osf.io/...)
 
 format:
   html:

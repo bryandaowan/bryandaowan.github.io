@@ -13,7 +13,8 @@ format:
     subtitle: "Curriculum vitae"
 ---
 
-[daowanbryan@gmail.com](mailto:daowanbryan@gmail.com) · [linkedin.com/in/daowanbryan](https://www.linkedin.com/in/daowanbryan)
+[daowanbryan@gmail.com](mailto:daowanbryan@gmail.com) · [linkedin.com/in/daowanbryan](https://www.linkedin.com/in/daowanbryan)\
+[bryandaowan.github.io](https://bryandaowan.github.io) · ORCID [0009-0005-2598-2172](https://orcid.org/0009-0005-2598-2172)
 
 [Last revised 26 December 2026.]{.status} [[Download as PDF](cv.pdf)]{.content-visible when-format="html"}
 
